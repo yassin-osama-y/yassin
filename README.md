@@ -24,10 +24,6 @@ SOC Analyst and Software Engineering student in Egypt, focused on cybersecurity,
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## GitHub Stats
-
-![Yassin's GitHub stats](https://github-readme-stats.vercel.app/api?username=yassin-osama-y&show_icons=true&theme=tokyonight)
-
 ## Contact
 
 - Email: [yassinosama10606@gmail.com](mailto:yassinosama10606@gmail.com)
